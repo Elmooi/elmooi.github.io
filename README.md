@@ -1,2 +1,3 @@
-# elmooi.github.io
-Seoyoung Park — Speech AI Research Portfolio
+# Seoyoung Park
+
+Speech AI research portfolio.
